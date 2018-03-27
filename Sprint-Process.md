@@ -24,4 +24,7 @@ This is mainly standard agile, but includes aspects of "Lean Startup" hypothesis
     - How do we make this standard?
 10. Identify what needs improvement.
     - Conduct "5 whys" analysis.
-11. Identify specific updates to documentation or processes.
+11. Identify specific updates to:
+    - documentation
+    - processes
+    - tools
